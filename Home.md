@@ -5,8 +5,10 @@ Welcome to the PyCon Pune 2017. Below is the list of projects (announced) for de
 ### Example name
 
 Leader(s):
+
     - xyz
 
 Participants:
+
     - abc
 
